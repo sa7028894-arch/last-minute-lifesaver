@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+  min-height: 100vh;
+  color: #fff;
+  padding: 20px;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+h1 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 5px;
+  color: #e94560;
+}
+
+.subtitle {
+  text-align: center;
+  color: #a8b2d8;
+  margin-bottom: 30px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  padding: 25px;
+  margin-bottom: 20px;
+  backdrop-filter: blur(10px);
+}
+
+.card h2 {
+  margin-bottom: 15px;
+  color: #e94560;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.2);
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+  font-size: 1rem;
+}
+
+input::placeholder, textarea::placeholder {
+  color: #a8b2d8;
+}
+
+textarea {
+  height: 80px;
+  resize: none;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #e94560;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #c73652;
+}
+
+.ai-box {
+  margin-top: 15px;
+  padding: 15px;
+  background: rgba(233, 69, 96, 0.1);
+  border-left: 4px solid #e94560;
+  border-radius: 8px;
+  color: #a8b2d8;
+  min-height: 60px;
+  white-space: pre-wrap;
+}
+
+.task-item {
+  background: rgba(255,255,255,0.05);
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-left: 4px solid #e94560;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task-info h3 {
+  font-size: 1rem;
+  color: #fff;
+}
+
+.task-info p {
+  font-size: 0.85rem;
+  color: #a8b2d8;
+}
+
+.task-actions button {
+  width: auto;
+  padding: 6px 12px;
+  margin-left: 8px;
+  font-size: 0.8rem;
+}
+
+.urgent {
+  border-left: 4px solid #ff4444;
+}
+
+.done {
+  opacity: 0.4;
+  text-decoration: line-through;
+}
+
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  margin-top: 5px;
+}
+
+.badge.urgent { background: #ff4444; color: white; }
+.badge.normal { background: #f0a500; color: white; }
+.badge.done { background: #4caf50; color: white; } 
