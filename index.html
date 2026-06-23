@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Last-Minute Life Saver</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>⏰ Last-Minute Life Saver</h1>
+    <p class="subtitle">Your AI-powered productivity companion</p>
+
+    <!-- Add Task Section -->
+    <div class="card">
+      <h2>➕ Add New Task</h2>
+      <input type="text" id="taskName" placeholder="Task name (e.g. Submit assignment)" />
+      <input type="datetime-local" id="taskDeadline" />
+      <select id="taskCategory">
+        <option value="academic">📚 Academic</option>
+        <option value="work">💼 Work</option>
+        <option value="personal">🏠 Personal</option>
+        <option value="finance">💰 Finance</option>
+      </select>
+      <textarea id="taskNotes" placeholder="Any additional notes..."></textarea>
+      <button onclick="addTask()">Add Task</button>
+    </div>
+
+    <!-- AI Suggestion Section -->
+    <div class="card">
+      <h2>🤖 AI Assistant</h2>
+      <button onclick="getAISuggestions()">Get AI Priority Plan</button>
+      <div id="aiResponse" class="ai-box">AI suggestions will appear here...</div>
+    </div>
+
+    <!-- Task List Section -->
+    <div class="card">
+      <h2>📋 My Tasks</h2>
+      <div id="taskList">No tasks yet. Add one above!</div>
+    </div>
+
+  </div>
+
+  <script src="gemini.js"></script>
+  <script src="app.js"></script>
+</body>
+</html> 
